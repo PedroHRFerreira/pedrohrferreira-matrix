@@ -13,14 +13,14 @@ export const portfolioContent = {
   ],
   profile: {
     name: 'Pedro Henrique Rodrigues',
-    role: 'Engenheiro de Software Full Stack',
+    role: 'Full Stack Software Engineer',
     introduction:
-      'Desenvolvo produtos web e mobile, microsserviços e soluções de IA para plataformas de grande escala.',
+      'Desenvolvo produtos web e mobile e ferramentas de IA com LLMs e RAG.',
     about: [
-      'Sou desenvolvedor Full Stack com mais de 4 anos de experiência, atuando da arquitetura à implementação com TypeScript, Go, Laravel e Python.',
-      'Minha experiência reúne produtos com centenas de milhares de usuários, aplicativos publicados, ferramentas open source e soluções de IA com LLM e RAG em produção.'
+      'Se não existe, eu crio.',
+      'Engenheiro de software Full Stack com experiência em produtos web, mobile e IA. Na Braip, construí a interface do Braip Shop e desenvolvi recursos de IA para o Braip Members. Também criei o Rods SDK, com mais de 6 mil downloads no npm.'
     ],
-    availability: 'Aberto a conversas profissionais e novos desafios.',
+    availability: 'Governador Valadares, MG · Web, mobile e IA',
     location: 'Governador Valadares, MG'
   },
   entry: {
@@ -83,11 +83,11 @@ export const portfolioContent = {
       title: 'Engenheiro de Software',
       organization: 'Braip',
       summary:
-        'Na Braip desde 2022 e engenheiro de software desde 2023, atuo em produtos digitais e pagamentos para uma plataforma com mais de 900 mil usuários.',
+        'Na Braip desde 2022, desenvolvo interfaces e serviços para vendas e pagamentos. A empresa divulga 11,5 milhões de usuários cadastrados.',
       highlights: [
-        'Microsserviços com Go, Node.js e Laravel, além de interfaces com Vue, React e TypeScript',
-        'Soluções de IA/LLM em Python e FastAPI com contexto via RAG',
-        'Aplicativo financeiro em React Native e Expo publicado na Google Play e App Store'
+        'Construí a interface de vendas ao vivo do Braip Shop e conectei as telas aos serviços da Braip',
+        'Desenvolvi APIs em Python para os tutores de IA do Braip Members consultarem materiais de referência',
+        'Desenvolvi funcionalidades mobile em React Native e Expo e participei dos testes e da publicação'
       ]
     },
     {
@@ -179,7 +179,7 @@ export const portfolioContent = {
       slug: 'rods-sdk',
       title: 'Rods SDK',
       summary:
-        'Framework TypeScript/npm open source para recuperação de contexto, governança e fluxos com agentes de IA.',
+        'Ferramenta de código aberto para agentes encontrarem contexto em repositórios. Mais de 6 mil downloads no npm.',
       technologies: ['TypeScript', 'IA', 'MCP', 'Codex', 'Claude Code', 'Gemini'],
       links: [{ label: 'Ver repositório', href: `${githubUrl}/rods-sdk` }],
       status: 'Open source'
@@ -203,11 +203,13 @@ export const portfolioContent = {
       status: 'Projeto público'
     },
     {
-      slug: 'arca-tracker',
-      title: 'ARCA Tracker',
-      summary: 'Aplicativo local-first para acompanhamento de carteira.',
-      technologies: ['React Native', 'Expo', 'SQLite', 'Cloudflare Workers'],
-      links: [{ label: 'Ver repositório', href: `${githubUrl}/arca-tracker` }]
+      slug: 'verdagro',
+      title: 'VerdAgro',
+      summary:
+        'Projeto da equipe EcoByte, finalista do HackBrasil 2026. Implementei a consulta ao diagnóstico salvo, a troca de mensagens nas negociações e testes da demonstração.',
+      technologies: ['TypeScript', 'Back-end', 'Testes E2E'],
+      links: [{ label: 'Ver repositório', href: 'https://github.com/EcoByte-hub/VerdAgro' }],
+      status: 'Finalista do HackBrasil 2026'
     },
     {
       slug: 'rods-themes',
