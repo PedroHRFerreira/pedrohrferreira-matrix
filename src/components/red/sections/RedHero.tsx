@@ -35,14 +35,13 @@ export function RedHero({ content }: RedHeroProps) {
               {firstNames} <span>{surname}</span>
             </h1>
             <p className={styles.heroIntroduction}>
-              <strong>{profile.role}.</strong> Desenvolvimento Full Stack com foco em back-end,
-              arquitetura distribuída e experiências digitais que conectam sistemas e pessoas.
+              <strong>{profile.role}.</strong> {profile.introduction}
             </p>
             <div className={styles.quote}>
               <p>“Sempre aprendendo. Sempre refatorando. Sempre melhorando.”</p>
               <span>
                 {
-                  '// GITHUB: @PedroHRFerreira · FOCO: Back-end, AI Agent Workflows & Local-First Systems'
+                  '// GITHUB: @PedroHRFerreira · FOCO: Full Stack, LLMs, RAG & AI Tools'
                 }
               </span>
             </div>

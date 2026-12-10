@@ -62,7 +62,7 @@ test('mantém a introdução obrigatória e publica o conteúdo profissional em 
   await expect(
     page
       .locator('[data-section="hero"]')
-      .getByText(/Engenheiro de Software Full Stack/)
+      .getByText(/Full Stack Software Engineer/)
       .first()
   ).toBeVisible()
   await expect(page.getByRole('navigation', { name: 'Navegação principal' })).toContainText(

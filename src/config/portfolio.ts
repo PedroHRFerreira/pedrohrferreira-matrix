@@ -13,14 +13,14 @@ export const portfolioContent = {
   ],
   profile: {
     name: 'Pedro Henrique Rodrigues',
-    role: 'Full Stack Software Engineer',
+    role: 'Full Stack Software Engineer | LLMs, RAG & AI Tools',
     introduction:
       'Desenvolvo produtos web e mobile e ferramentas de IA com LLMs e RAG.',
     about: [
       'Se não existe, eu crio.',
       'Engenheiro de software Full Stack com experiência em produtos web, mobile e IA. Na Braip, construí a interface do Braip Shop e desenvolvi recursos de IA para o Braip Members. Também criei o Rods SDK, com mais de 6 mil downloads no npm.'
     ],
-    availability: 'Governador Valadares, MG · Web, mobile e IA',
+    availability: 'Código aberto e projetos autorais.',
     location: 'Governador Valadares, MG'
   },
   entry: {
